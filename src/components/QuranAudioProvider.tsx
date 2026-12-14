@@ -9,6 +9,7 @@ import React, {
   useState,
 } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   Pause,
   Play,
@@ -255,6 +256,9 @@ export function QuranAudioProvider({
     };
   }, [autoAdvance, currentIndex, verses, loadAndPlayIndex]);
 
+  const pathname = usePathname();
+  const isRoyalHome = pathname === "/";
+
   const currentVerse =
     currentIndex !== null ? verses[currentIndex] ?? null : null;
   const reciterLabel =
@@ -293,10 +297,14 @@ export function QuranAudioProvider({
         <div
           role="region"
           aria-label="Persistent Quran Audio Player"
-          className="fixed inset-x-0 bottom-0 z-50 border-t border-[#d4ae5c]/45 bg-[#08291b]/95 text-white shadow-[0_-6px_28px_rgba(0,0,0,0.35)] backdrop-blur-md"
+          className={`fixed inset-x-0 bottom-0 z-50 border-t text-white shadow-[0_-6px_28px_rgba(0,0,0,0.35)] backdrop-blur-md ${
+            isRoyalHome
+              ? "border-[#D1AE68]/45 bg-[#142B52]/95"
+              : "border-[#d4ae5c]/45 bg-[#08291b]/95"
+          }`}
         >
           {/* Thin top progress bar */}
-          <div className="h-1 w-full bg-[#134d35]">
+          <div className={`h-1 w-full ${isRoyalHome ? "bg-[#244A78]" : "bg-[#134d35]"}`}>
             <div
               className="h-full bg-[#d4ae5c] transition-all duration-150"
               style={{ width: `${progressPercent}%` }}
@@ -309,7 +317,13 @@ export function QuranAudioProvider({
               href={`/quran/${getSurahSlugById(surah.id)}#ayah-${currentVerse.numberInSurah}`}
               className="group flex items-center gap-3 min-w-0"
             >
-              <div className="hidden sm:flex h-10 w-12 shrink-0 items-center justify-center rounded-lg border border-[#d4ae5c]/40 bg-[#0c3b28] font-arabic text-lg text-[#e5c983]">
+              <div
+                className={`hidden sm:flex h-10 w-12 shrink-0 items-center justify-center rounded-lg border font-arabic text-lg text-[#e5c983] ${
+                  isRoyalHome
+                    ? "border-[#D1AE68]/40 bg-[#244A78]"
+                    : "border-[#d4ae5c]/40 bg-[#0c3b28]"
+                }`}
+              >
                 {surah.nameArabic}
               </div>
               <div className="min-w-0">

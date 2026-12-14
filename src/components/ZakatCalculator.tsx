@@ -391,4 +391,54 @@ export function ZakatCalculator({
                   Net Zakatable Wealth
                 </span>
                 <span className="font-bold text-white">
-                  {formatMoney(ne
+                  {formatMoney(netWealth)}
+                </span>
+              </div>
+              <div className="flex items-center justify-between text-xs text-[#b8c6be]">
+                <span>
+                  {nisabType === "silver" ? "Silver" : "Gold"} Nisab Threshold
+                </span>
+                <span>{formatMoney(nisabThreshold)}</span>
+              </div>
+            </div>
+
+            <div
+              className={`rounded-xl border p-4 text-center ${
+                isRoyal
+                  ? "border-[#D1AE68]/45 bg-[#244A78]"
+                  : "border-[#d4ae5c]/40 bg-[#0c3b28]"
+              }`}
+            >
+              <div
+                className={`text-xs font-semibold uppercase tracking-wider ${
+                  isRoyal ? "text-[#D1AE68]" : "text-[#e5c983]"
+                }`}
+              >
+                Total Zakat Payable (2.5%)
+              </div>
+              <div className="mt-1 font-serif text-3xl font-bold text-white">
+                {formatMoney(zakatDue)}
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-4 flex items-start gap-2 border-t border-white/10 pt-3 text-[11px] leading-relaxed text-[#cfe0d6]">
+            <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#e5c983]" />
+            <span>
+              Zakat becomes obligatory when net savings equal or exceed the Nisab
+              for one full lunar year (Hawl).{" "}
+              {compact && (
+                <Link
+                  href="/lifestyle"
+                  className="font-semibold text-[#e5c983] underline"
+                >
+                  Learn Zakah rules →
+                </Link>
+              )}
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
