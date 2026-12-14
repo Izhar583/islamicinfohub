@@ -86,20 +86,20 @@ export function NewsletterForm({
     <section
       className={`relative overflow-hidden border-y ${
         isRoyal
-          ? "bg-[#142B52] border-[#244A78]"
+          ? "bg-[#0B3048] border-[#154563]"
           : "bg-[#0c3b28] border-[#1a563d]"
       }`}
     >
       <div
         className={`pointer-events-none absolute left-0 bottom-0 w-72 ${
-          isRoyal ? "text-[#D1AE68]/15" : "text-[#d4ae5c]/15"
+          isRoyal ? "text-[#B9F12F]/12" : "text-[#d4ae5c]/15"
         }`}
       >
         <MosqueSkylineSvg className="h-24 w-full" />
       </div>
       <div
         className={`pointer-events-none absolute right-0 bottom-0 w-72 ${
-          isRoyal ? "text-[#D1AE68]/10" : "text-[#d4ae5c]/10"
+          isRoyal ? "text-[#B9F12F]/8" : "text-[#d4ae5c]/10"
         }`}
       >
         <MosqueSkylineSvg className="h-24 w-full scale-x-[-1]" />
@@ -109,19 +109,19 @@ export function NewsletterForm({
           <div
             className={`hidden sm:flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border ${
               isRoyal
-                ? "border-[#D1AE68]/45 bg-[#244A78] text-[#D1AE68]"
+                ? "border-[#B9F12F]/45 bg-[#124261] text-[#B9F12F]"
                 : "border-[#d4ae5c]/40 bg-[#144d35] text-[#e5c983]"
             }`}
           >
             <Mail className="h-6 w-6" />
           </div>
           <div>
-            <h2 className="font-serif text-xl sm:text-2xl font-bold text-white">
+            <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#F2F0E9]">
               {title}
             </h2>
             <p
               className={`mt-0.5 text-xs sm:text-sm ${
-                isRoyal ? "text-[#DCE3EA]" : "text-[#d9e2dc]"
+                isRoyal ? "text-[#d5e1e8]" : "text-[#d9e2dc]"
               }`}
             >
               {description}
@@ -134,7 +134,7 @@ export function NewsletterForm({
             <div
               className={`flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-medium border ${
                 isRoyal
-                  ? "bg-[#244A78] text-[#D1AE68] border-[#D1AE68]/45"
+                  ? "bg-[#124261] text-[#B9F12F] border-[#B9F12F]/45"
                   : "bg-[#144d35] text-[#e5c983] border-[#d4ae5c]/40"
               }`}
             >
@@ -143,20 +143,20 @@ export function NewsletterForm({
             </div>
           ) : (
             <form onSubmit={handleSubmit}>
-              <div className="flex items-center overflow-hidden rounded-full bg-[#F5F1E8] p-1 shadow-md">
+              <div className="flex items-center overflow-hidden rounded-full bg-[#F2F0E9] p-1 shadow-md">
                 <input
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email address"
                   aria-label="Email address"
-                  className="min-w-0 flex-1 bg-transparent px-4 py-2 text-sm text-[#142B52] placeholder:text-[#5c6b7a] focus:outline-none"
+                  className="min-w-0 flex-1 bg-transparent px-4 py-2 text-sm text-[#0B3048] placeholder:text-[#4b6779] focus:outline-none"
                 />
                 <button
                   type="submit"
                   className={`shrink-0 rounded-full px-6 py-2 text-sm font-semibold transition-colors cursor-pointer ${
                     isRoyal
-                      ? "bg-[#D1AE68] text-[#142B52] hover:bg-[#e1c27e]"
+                      ? "bg-[#B9F12F] text-[#0B3048] hover:bg-[#caf855]"
                       : "bg-[#d4ae5c] text-[#0c3b28] hover:bg-[#e5c983]"
                   }`}
                 >

@@ -299,14 +299,14 @@ export function QuranAudioProvider({
           aria-label="Persistent Quran Audio Player"
           className={`fixed inset-x-0 bottom-0 z-50 border-t text-white shadow-[0_-6px_28px_rgba(0,0,0,0.35)] backdrop-blur-md ${
             isRoyalHome
-              ? "border-[#D1AE68]/45 bg-[#142B52]/95"
+              ? "border-[#B9F12F]/45 bg-[#0B3048]/95"
               : "border-[#d4ae5c]/45 bg-[#08291b]/95"
           }`}
         >
           {/* Thin top progress bar */}
-          <div className={`h-1 w-full ${isRoyalHome ? "bg-[#244A78]" : "bg-[#134d35]"}`}>
+          <div className={`h-1 w-full ${isRoyalHome ? "bg-[#154563]" : "bg-[#134d35]"}`}>
             <div
-              className="h-full bg-[#d4ae5c] transition-all duration-150"
+              className={`h-full transition-all duration-150 ${isRoyalHome ? "bg-[#B9F12F]" : "bg-[#d4ae5c]"}`}
               style={{ width: `${progressPercent}%` }}
             />
           </div>
@@ -318,10 +318,10 @@ export function QuranAudioProvider({
               className="group flex items-center gap-3 min-w-0"
             >
               <div
-                className={`hidden sm:flex h-10 w-12 shrink-0 items-center justify-center rounded-lg border font-arabic text-lg text-[#e5c983] ${
+                className={`hidden sm:flex h-10 w-12 shrink-0 items-center justify-center rounded-lg border font-arabic text-lg ${
                   isRoyalHome
-                    ? "border-[#D1AE68]/40 bg-[#244A78]"
-                    : "border-[#d4ae5c]/40 bg-[#0c3b28]"
+                    ? "border-[#B9F12F]/40 bg-[#124261] text-[#B9F12F]"
+                    : "border-[#d4ae5c]/40 bg-[#0c3b28] text-[#e5c983]"
                 }`}
               >
                 {surah.nameArabic}

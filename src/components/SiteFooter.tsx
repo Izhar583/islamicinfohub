@@ -13,7 +13,7 @@ export function SiteFooter() {
     <footer
       className={
         isRoyal
-          ? "bg-[#142B52] text-[#DCE3EA]"
+          ? "bg-[#0B3048] text-[#F2F0E9]"
           : "bg-[#08291b] text-[#d9e2dc]"
       }
     >
@@ -52,7 +52,7 @@ export function SiteFooter() {
                   aria-label={social.name}
                   className={`flex h-8 w-8 items-center justify-center rounded-full border transition-colors ${
                     isRoyal
-                      ? "border-[#396294] bg-[#244A78] text-[#D1AE68] hover:bg-[#D1AE68] hover:text-[#142B52]"
+                      ? "border-[#1b5073] bg-[#124261] text-[#B9F12F] hover:bg-[#B9F12F] hover:text-[#0B3048]"
                       : "border-[#1f5c41] bg-[#0e3927] text-[#e5c983] hover:bg-[#d4ae5c] hover:text-[#08291b]"
                   }`}
                 >
@@ -205,14 +205,22 @@ export function SiteFooter() {
             <div
               className={`relative flex w-full max-w-[230px] flex-col items-center justify-center rounded-t-[70px] rounded-b-xl border px-5 py-6 text-center shadow-inner ${
                 isRoyal
-                  ? "border-[#D1AE68]/45 bg-[#1b3664]"
+                  ? "border-[#B9F12F]/45 bg-[#0f3d5a]"
                   : "border-[#d4ae5c]/45 bg-[#0a3121]"
               }`}
             >
-              <div className="mb-1.5 text-xs tracking-widest text-[#d4ae5c]">
+              <div
+                className={`mb-1.5 text-xs tracking-widest ${
+                  isRoyal ? "text-[#B9F12F]" : "text-[#d4ae5c]"
+                }`}
+              >
                 ✦ ✦ ✦
               </div>
-              <p className="font-serif text-[13px] italic leading-relaxed text-[#e5c983]">
+              <p
+                className={`font-serif text-[13px] italic leading-relaxed ${
+                  isRoyal ? "text-[#F2F0E9]" : "text-[#e5c983]"
+                }`}
+              >
                 May Allah increase us in knowledge and guide us always. Ameen.
               </p>
             </div>
@@ -224,7 +232,7 @@ export function SiteFooter() {
       <div
         className={`border-t ${
           isRoyal
-            ? "border-[#244A78] bg-[#0e1f3d]"
+            ? "border-[#154563] bg-[#072133]"
             : "border-[#144731] bg-[#051d13]"
         }`}
       >

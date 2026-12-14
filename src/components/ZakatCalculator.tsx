@@ -130,33 +130,33 @@ export function ZakatCalculator({
     <div
       className={`overflow-hidden rounded-2xl border shadow-sm ${
         isRoyal
-          ? "border-[#DCE3EA] bg-[#F5F1E8]"
+          ? "border-[#0B3048]/15 bg-[#F2F0E9]"
           : "border-[#dfd7c2] bg-[#fdfbf7]"
       }`}
     >
       {/* Header */}
       <div
         className={`flex flex-wrap items-center justify-between gap-3 px-5 py-4 text-white ${
-          isRoyal ? "bg-[#142B52]" : "bg-[#0c3b28]"
+          isRoyal ? "bg-[#0B3048]" : "bg-[#0c3b28]"
         }`}
       >
         <div className="flex items-center gap-3">
           <span
             className={`flex h-10 w-10 items-center justify-center rounded-xl border ${
               isRoyal
-                ? "border-[#D1AE68]/45 bg-[#244A78] text-[#D1AE68]"
+                ? "border-[#B9F12F]/45 bg-[#124261] text-[#B9F12F]"
                 : "border-[#d4ae5c]/40 bg-[#144d35] text-[#e5c983]"
             }`}
           >
             <Calculator className="h-5 w-5" />
           </span>
           <div>
-            <h2 className="font-serif text-xl sm:text-2xl font-bold">
+            <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#F2F0E9]">
               Zakat Calculator
             </h2>
             <p
               className={`text-xs ${
-                isRoyal ? "text-[#DCE3EA]" : "text-[#d4e0d8]"
+                isRoyal ? "text-[#d5e1e8]" : "text-[#d4e0d8]"
               }`}
             >
               Calculate 2.5% annual Zakat based on Silver or Gold Nisab
@@ -173,7 +173,7 @@ export function ZakatCalculator({
             }
             className={`rounded-lg border px-3 py-1.5 text-xs font-semibold focus:outline-none cursor-pointer ${
               isRoyal
-                ? "border-[#D1AE68]/45 bg-[#0e1f3d] text-[#D1AE68]"
+                ? "border-[#B9F12F]/45 bg-[#072133] text-[#B9F12F]"
                 : "border-[#d4ae5c]/40 bg-[#08291b] text-[#e5c983]"
             }`}
           >
@@ -202,21 +202,21 @@ export function ZakatCalculator({
           <div
             className={`rounded-xl border p-4 space-y-3 ${
               isRoyal
-                ? "border-[#DCE3EA] bg-[#DCE3EA]/45"
+                ? "border-[#0B3048]/12 bg-white/75"
                 : "border-[#e5decb] bg-[#f4efe2]"
             }`}
           >
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span
                 className={`text-xs font-bold ${
-                  isRoyal ? "text-[#142B52]" : "text-[#15281e]"
+                  isRoyal ? "text-[#0B3048]" : "text-[#15281e]"
                 }`}
               >
                 Nisab Standard
               </span>
               <div
                 className={`inline-flex rounded-full border bg-white p-0.5 text-xs font-semibold ${
-                  isRoyal ? "border-[#DCE3EA]" : "border-[#dfd7c2]"
+                  isRoyal ? "border-[#0B3048]/15" : "border-[#dfd7c2]"
                 }`}
               >
                 <button
@@ -225,7 +225,7 @@ export function ZakatCalculator({
                   className={`rounded-full px-3 py-1 transition-colors cursor-pointer ${
                     nisabType === "silver"
                       ? isRoyal
-                        ? "bg-[#244A78] text-[#F5F1E8]"
+                        ? "bg-[#0B3048] text-[#B9F12F]"
                         : "bg-[#0c3b28] text-[#e5c983]"
                       : "text-[#4f5e55]"
                   }`}
@@ -238,7 +238,7 @@ export function ZakatCalculator({
                   className={`rounded-full px-3 py-1 transition-colors cursor-pointer ${
                     nisabType === "gold"
                       ? isRoyal
-                        ? "bg-[#244A78] text-[#F5F1E8]"
+                        ? "bg-[#0B3048] text-[#B9F12F]"
                         : "bg-[#0c3b28] text-[#e5c983]"
                       : "text-[#4f5e55]"
                   }`}
@@ -340,7 +340,7 @@ export function ZakatCalculator({
         <div
           className={`lg:col-span-5 flex flex-col justify-between rounded-2xl border p-5 sm:p-6 text-white ${
             isRoyal
-              ? "border-[#244A78] bg-[#142B52]"
+              ? "border-[#154563] bg-[#0B3048]"
               : "border-[#19533b] bg-[#08291b]"
           }`}
         >
@@ -348,7 +348,7 @@ export function ZakatCalculator({
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <span
                 className={`text-xs font-semibold uppercase tracking-wider ${
-                  isRoyal ? "text-[#D1AE68]" : "text-[#e5c983]"
+                  isRoyal ? "text-[#B9F12F]" : "text-[#e5c983]"
                 }`}
               >
                 Zakat Summary
@@ -357,9 +357,9 @@ export function ZakatCalculator({
                 className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
                   isEligible
                     ? isRoyal
-                      ? "bg-[#244A78] text-[#D1AE68]"
+                      ? "bg-[#B9F12F] text-[#0B3048]"
                       : "bg-[#16593d] text-[#e5c983]"
-                    : "bg-white/10 text-[#DCE3EA]"
+                    : "bg-white/10 text-[#F2F0E9]"
                 }`}
               >
                 {isEligible ? (
@@ -405,18 +405,18 @@ export function ZakatCalculator({
             <div
               className={`rounded-xl border p-4 text-center ${
                 isRoyal
-                  ? "border-[#D1AE68]/45 bg-[#244A78]"
+                  ? "border-[#B9F12F]/45 bg-[#124261]"
                   : "border-[#d4ae5c]/40 bg-[#0c3b28]"
               }`}
             >
               <div
                 className={`text-xs font-semibold uppercase tracking-wider ${
-                  isRoyal ? "text-[#D1AE68]" : "text-[#e5c983]"
+                  isRoyal ? "text-[#B9F12F]" : "text-[#e5c983]"
                 }`}
               >
                 Total Zakat Payable (2.5%)
               </div>
-              <div className="mt-1 font-serif text-3xl font-bold text-white">
+              <div className="mt-1 font-serif text-3xl font-bold text-[#F2F0E9]">
                 {formatMoney(zakatDue)}
               </div>
             </div>

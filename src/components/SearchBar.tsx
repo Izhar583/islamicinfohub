@@ -34,14 +34,14 @@ export function SearchBar({
       onSubmit={handleSubmit}
       className={`flex w-full items-center overflow-hidden rounded-full border p-1.5 shadow-lg ${
         isRoyal
-          ? "border-[#DCE3EA] bg-[#F5F1E8]"
+          ? "border-[#0B3048]/15 bg-[#F2F0E9]"
           : "border-[#dfd7c2] bg-[#fdfbf7]"
       } ${className}`}
     >
       <div className="flex flex-1 items-center gap-2.5 pl-4">
         <Search
           className={`h-4 w-4 shrink-0 ${
-            isRoyal ? "text-[#244A78]" : "text-[#7c857e]"
+            isRoyal ? "text-[#0B3048]" : "text-[#7c857e]"
           }`}
         />
         <input
@@ -52,7 +52,7 @@ export function SearchBar({
           aria-label="Search Islamic knowledge"
           className={`w-full bg-transparent py-1.5 text-sm focus:outline-none ${
             isRoyal
-              ? "text-[#142B52] placeholder:text-[#48607e]"
+              ? "text-[#0B3048] placeholder:text-[#456377]"
               : "text-[#1a2b22] placeholder:text-[#6f7b73]"
           }`}
         />
@@ -61,7 +61,7 @@ export function SearchBar({
         type="submit"
         className={`shrink-0 rounded-full px-6 py-2 text-sm font-semibold transition-colors cursor-pointer ${
           isRoyal
-            ? "bg-[#D1AE68] text-[#142B52] hover:bg-[#e1c27e]"
+            ? "bg-[#B9F12F] text-[#0B3048] hover:bg-[#caf855]"
             : "bg-[#d4ae5c] text-[#0c3b28] hover:bg-[#e5c983]"
         }`}
       >

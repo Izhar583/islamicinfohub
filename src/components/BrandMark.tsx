@@ -7,9 +7,9 @@ export function IslamInfoHubLogo({
   tagline?: string;
   variant?: "emerald" | "royal";
 }) {
-  const fillBg = variant === "royal" ? "#142B52" : "#092c1e";
-  const gold = variant === "royal" ? "#D1AE68" : "#d4ae5c";
-  const goldLight = variant === "royal" ? "#E5C983" : "#e5c983";
+  const fillBg = variant === "royal" ? "#0B3048" : "#092c1e";
+  const gold = variant === "royal" ? "#B9F12F" : "#d4ae5c";
+  const goldLight = variant === "royal" ? "#B9F12F" : "#e5c983";
 
   return (
     <div className="flex items-center gap-3">
@@ -89,11 +89,11 @@ export function SectionHeading({
   align?: "center" | "left";
   variant?: "emerald" | "royal";
 }) {
-  const titleColor = variant === "royal" ? "text-[#142B52]" : "text-[#15281e]";
-  const subColor = variant === "royal" ? "text-[#48607e]" : "text-[#5c6b62]";
-  const goldColor = variant === "royal" ? "text-[#D1AE68]" : "text-[#c8a355]";
+  const titleColor = variant === "royal" ? "text-[#0B3048]" : "text-[#15281e]";
+  const subColor = variant === "royal" ? "text-[#35566c]" : "text-[#5c6b62]";
+  const goldColor = variant === "royal" ? "text-[#7aa814]" : "text-[#c8a355]";
   const lineTo =
-    variant === "royal" ? "to-[#D1AE68]" : "to-[#c8a355]";
+    variant === "royal" ? "to-[#B9F12F]" : "to-[#c8a355]";
 
   if (align === "left") {
     return (

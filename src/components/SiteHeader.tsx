@@ -232,7 +232,7 @@ export function SiteHeader() {
       <div
         className={`border-b text-xs ${
           isRoyal
-            ? "bg-[#0e1f3d] border-[#244A78] text-[#DCE3EA]"
+            ? "bg-[#072133] border-[#154563] text-[#F2F0E9]"
             : "bg-[#072418] border-[#144731] text-[#dfd5ba]"
         }`}
       >
@@ -240,14 +240,14 @@ export function SiteHeader() {
           <div className="flex items-center gap-2 truncate">
             <BookOpen
               className={`h-3.5 w-3.5 shrink-0 ${
-                isRoyal ? "text-[#D1AE68]" : "text-[#d4ae5c]"
+                isRoyal ? "text-[#B9F12F]" : "text-[#d4ae5c]"
               }`}
             />
             <span className="truncate font-medium tracking-wide">
               Islamic Knowledge{" "}
               <span
                 className={`mx-1 ${
-                  isRoyal ? "text-[#D1AE68]" : "text-[#d4ae5c]"
+                  isRoyal ? "text-[#B9F12F]" : "text-[#d4ae5c]"
                 }`}
               >
                 •
@@ -255,7 +255,7 @@ export function SiteHeader() {
               Authentic Sources{" "}
               <span
                 className={`mx-1 ${
-                  isRoyal ? "text-[#D1AE68]" : "text-[#d4ae5c]"
+                  isRoyal ? "text-[#B9F12F]" : "text-[#d4ae5c]"
                 }`}
               >
                 •
@@ -266,7 +266,7 @@ export function SiteHeader() {
           <div className="hidden sm:flex items-center gap-2.5 shrink-0">
             <Moon
               className={`h-3.5 w-3.5 ${
-                isRoyal ? "text-[#D1AE68]" : "text-[#d4ae5c]"
+                isRoyal ? "text-[#B9F12F]" : "text-[#d4ae5c]"
               }`}
             />
             <span className="opacity-90">Follow Us:</span>
@@ -279,7 +279,7 @@ export function SiteHeader() {
       <div
         className={`border-b ${
           isRoyal
-            ? "islamic-pattern-royal border-[#244A78]"
+            ? "islamic-pattern-royal border-[#154563]"
             : "islamic-pattern-bg border-[#1c563d]"
         }`}
         ref={navRef}
@@ -316,10 +316,10 @@ export function SiteHeader() {
                       className={`inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-[13.5px] font-medium transition-all ${
                         active
                           ? isRoyal
-                            ? "bg-[#D1AE68] text-[#142B52] font-semibold shadow-sm"
+                            ? "bg-[#B9F12F] text-[#0B3048] font-semibold shadow-sm"
                             : "bg-[#e2c074] text-[#0c3b28] font-semibold shadow-sm"
                           : isRoyal
-                          ? "text-[#F5F1E8] hover:bg-white/10 hover:text-[#D1AE68]"
+                          ? "text-[#F2F0E9] hover:bg-white/10 hover:text-[#B9F12F]"
                           : "text-[#f2ede0] hover:bg-white/10 hover:text-[#e5c983]"
                       }`}
                     >
@@ -363,10 +363,10 @@ export function SiteHeader() {
                   className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13.5px] font-medium transition-all ${
                     active
                       ? isRoyal
-                        ? "bg-[#D1AE68] text-[#142B52] font-semibold shadow-sm"
+                        ? "bg-[#B9F12F] text-[#0B3048] font-semibold shadow-sm"
                         : "bg-[#e2c074] text-[#0c3b28] font-semibold shadow-sm"
                       : isRoyal
-                      ? "text-[#F5F1E8] hover:bg-white/10 hover:text-[#D1AE68]"
+                      ? "text-[#F2F0E9] hover:bg-white/10 hover:text-[#B9F12F]"
                       : "text-[#f2ede0] hover:bg-white/10 hover:text-[#e5c983]"
                   }`}
                 >
@@ -415,7 +415,7 @@ export function SiteHeader() {
           <div
             className={`border-t px-4 py-4 lg:hidden ${
               isRoyal
-                ? "border-[#244A78] bg-[#0e1f3d]"
+                ? "border-[#154563] bg-[#072133]"
                 : "border-[#1c563d] bg-[#092d1e]"
             }`}
           >

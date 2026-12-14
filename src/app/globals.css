@@ -60,17 +60,17 @@ body {
   background-size: 28px 28px;
 }
 
-/* Islamic Royal Blue & Gold geometric pattern */
+/* Deep Midnight Teal & Vibrant Neon Lime Homepage pattern */
 .islamic-pattern-royal {
-  background-color: #142b52;
+  background-color: #0B3048;
   background-image: radial-gradient(
       circle at 25% 25%,
-      rgba(209, 174, 104, 0.1) 1px,
+      rgba(185, 241, 47, 0.08) 1px,
       transparent 1px
     ),
     radial-gradient(
       circle at 75% 75%,
-      rgba(209, 174, 104, 0.1) 1px,
+      rgba(185, 241, 47, 0.08) 1px,
       transparent 1px
     );
   background-size: 28px 28px;
